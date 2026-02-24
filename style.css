@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+   background-color: black;
+   color: antiquewhite;
+   font-family: Arial, Helvetica, sans-serif;
+}
+
+.interface{
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 4%;
+}
+
+.flex{
+    display: flex;
+}
+
+/* Espaçamento padrão entre sections */
+section{
+    padding: 80px 0;
+}
+
+/* Botões */
+
+.btn-contato{
+    padding: 10px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: antiquewhite;
+    border-radius: 30px;
+    text-decoration: none;
+    color: black;
+    display: inline-block;
+    transition: .2s;
+}
+
+.btn-contato:hover{
+    box-shadow: 0px 0px 8px rgb(197, 186, 171);
+    transform: scale(1.05);
+    color: black;
+}
+
+.social-contatos button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: antiquewhite;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.social-contatos button:hover{
+    transform: scale(1.1);
+    box-shadow: 0 0 10px rgb(197, 186, 171);
+}
+
+.titulo{
+    font-size: 38px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* Header */
+
+header{
+    padding: 40px 0;
+}
+
+header .interface{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img{
+    width: 110px;
+}
+
+.menu-desktop{
+    flex: 1;
+    text-align: center;
+}
+
+.menu-desktop ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.menu-desktop ul li{
+    display: inline-block;
+    margin: 0 25px;
+}
+
+header a{
+    color: rgb(153, 149, 144);
+    text-decoration: none;
+    transition: .2s;
+}
+
+.menu-desktop a:hover{
+    color: antiquewhite;
+}
+
+/* Topo */
+
+.topo-do-site .flex{
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
+
+.topo-do-site h1{
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.topo-do-site p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.img-topo-site img{
+    width: 320px;
+    border-radius: 20px;
+}
+
+/* Projetos */
+
+.projetos .flex{
+    gap: 40px;
+    justify-content: center;
+}
+
+.projetos-box{
+    padding: 30px;
+    border-radius: 20px;
+    transition: .2s;
+    background-color: rgba(255,255,255,0.03);
+}
+
+.projetos-box:hover{
+    transform: scale(1.05);
+    box-shadow: 0 0 10px rgb(153, 149, 144);
+}
+
+.projetos-box h3{
+    margin-bottom: 15px;
+}
+
+/* Sobre */
+
+.sobre .flex{
+    align-items: center;
+    gap: 60px;
+}
+
+.img-sobre img{
+    width: 300px;
+    border-radius: 20px;
+}
+
+.sobre p{
+    margin-bottom: 20px;
+    line-height: 1.6;
+    text-align: justify;
+}
+
+/* Contato */
+
+.social-contatos{
+    text-align: center;
+}
+
+.social-contatos button{
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: antiquewhite;
+    margin: 0 8px;
+    transition: .2s;
+}
+
+.social-contatos button i{
+    color: black;
+    font-size: 24px;
+}
